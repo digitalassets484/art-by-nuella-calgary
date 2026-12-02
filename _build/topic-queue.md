@@ -13,10 +13,10 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Staff and team apparel: how to order shirts and hoodies without the headaches | Apparel | tshirt-logo.jpg | Custom apparel | published 2026-11-02 | team-apparel-ordering-guide
 - [x] Gift basket ideas for every occasion and how to build one that feels personal | Gift ideas | celebration-basket.jpg | Gift basket | published 2026-11-16 | gift-basket-ideas-for-every-occasion
 - [x] Which photos make the best 3D crystals: a simple checklist | Crystals | couple-rose.jpg | Photo crystal | published 2026-11-06 | which-photos-make-the-best-3d-crystals
-- [ ] Personalized gifts for new parents and new babies | Gift ideas | baby-led.jpg | Gift basket
+- [x] Personalized gifts for new parents and new babies | Gift ideas | baby-led.jpg | Gift basket | published 2026-12-01 | personalized-gifts-for-new-parents-and-new-babies
 - [x] Family reunion planning: shirts, favours and keepsakes | Events | event-family-reunion.jpg | Event favours or gifts | published 2026-11-16 | family-reunion-planning-shirts-favours-keepsakes
 - [ ] Engraved vs printed: how to pick the right way to personalize a gift | Gift ideas | engraved-bottle.jpg | Engraved cup or bottle
-- [ ] Employee recognition awards that feel earned | Business | award-pillar.jpg | Plaque or award
+- [x] Employee recognition awards that feel earned | Business | award-pillar.jpg | Plaque or award | published 2026-12-01 | employee-recognition-awards-that-feel-earned
 - [ ] Holiday gifting for clients and staff: how to plan early | Business | gift-basket.jpg | Corporate or team event
 - [ ] Anniversary gifts by year, with personal touches | Gift ideas | couple-christmas.jpg | Gift basket
 - [ ] Monogram ideas for robes, towels and tote bags | Apparel | ig-robes.jpg | Custom apparel
