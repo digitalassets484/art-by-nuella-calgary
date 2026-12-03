@@ -15,9 +15,9 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Which photos make the best 3D crystals: a simple checklist | Crystals | couple-rose.jpg | Photo crystal | published 2026-11-06 | which-photos-make-the-best-3d-crystals
 - [x] Personalized gifts for new parents and new babies | Gift ideas | baby-led.jpg | Gift basket | published 2026-12-01 | personalized-gifts-for-new-parents-and-new-babies
 - [x] Family reunion planning: shirts, favours and keepsakes | Events | event-family-reunion.jpg | Event favours or gifts | published 2026-11-16 | family-reunion-planning-shirts-favours-keepsakes
-- [ ] Engraved vs printed: how to pick the right way to personalize a gift | Gift ideas | engraved-bottle.jpg | Engraved cup or bottle
+- [x] Engraved vs printed: how to pick the right way to personalize a gift | Gift ideas | engraved-bottle.jpg | Engraved cup or bottle | published 2026-12-03 | engraved-vs-printed-how-to-pick-the-right-way-to-personalize-a-gift
 - [x] Employee recognition awards that feel earned | Business | award-pillar.jpg | Plaque or award | published 2026-12-01 | employee-recognition-awards-that-feel-earned
-- [ ] Holiday gifting for clients and staff: how to plan early | Business | gift-basket.jpg | Corporate or team event
+- [x] Holiday gifting for clients and staff: how to plan early | Business | gift-basket.jpg | Corporate or team event | published 2026-12-03 | holiday-gifting-for-clients-and-staff-how-to-plan-early
 - [ ] Anniversary gifts by year, with personal touches | Gift ideas | couple-christmas.jpg | Gift basket
 - [ ] Monogram ideas for robes, towels and tote bags | Apparel | ig-robes.jpg | Custom apparel
 - [ ] Planning a bridal shower: favours, gifts and the bridal party | Events | event-bridal-party.jpg | Baby or bridal shower
