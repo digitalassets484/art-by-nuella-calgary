@@ -18,8 +18,8 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Engraved vs printed: how to pick the right way to personalize a gift | Gift ideas | engraved-bottle.jpg | Engraved cup or bottle | published 2026-12-03 | engraved-vs-printed-how-to-pick-the-right-way-to-personalize-a-gift
 - [x] Employee recognition awards that feel earned | Business | award-pillar.jpg | Plaque or award | published 2026-12-01 | employee-recognition-awards-that-feel-earned
 - [x] Holiday gifting for clients and staff: how to plan early | Business | gift-basket.jpg | Corporate or team event | published 2026-12-03 | holiday-gifting-for-clients-and-staff-how-to-plan-early
-- [ ] Anniversary gifts by year, with personal touches | Gift ideas | couple-christmas.jpg | Gift basket
-- [ ] Monogram ideas for robes, towels and tote bags | Apparel | ig-robes.jpg | Custom apparel
+- [x] Anniversary gifts by year, with personal touches | Gift ideas | couple-christmas.jpg | Gift basket | published 2026-12-07 | anniversary-gifts-by-year-with-personal-touches
+- [x] Monogram ideas for robes, towels and tote bags | Apparel | ig-robes.jpg | Custom apparel | published 2026-12-07 | monogram-ideas-for-robes-towels-and-tote-bags
 - [ ] Planning a bridal shower: favours, gifts and the bridal party | Events | event-bridal-party.jpg | Baby or bridal shower
 - [ ] Leather journals and notebooks as gifts: wording and layout ideas | Gift ideas | leather-journal.jpg | Notebook or journal
 - [ ] Pet memorial and pet portrait crystals | Crystals | ig-dog-crystal.jpg | Photo crystal
