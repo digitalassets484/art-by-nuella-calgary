@@ -22,7 +22,7 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Monogram ideas for robes, towels and tote bags | Apparel | ig-robes.jpg | Custom apparel | published 2026-12-07 | monogram-ideas-for-robes-towels-and-tote-bags
 - [x] Planning a bridal shower: favours, gifts and the bridal party | Events | event-bridal-party.jpg | Baby or bridal shower | published 2026-12-11 | planning-a-bridal-shower-favours-gifts-and-the-bridal-party
 - [x] Leather journals and notebooks as gifts: wording and layout ideas | Gift ideas | leather-journal.jpg | Notebook or journal | published 2026-12-11 | leather-journals-and-notebooks-as-gifts-wording-and-layout-ideas
-- [ ] Pet memorial and pet portrait crystals | Crystals | ig-dog-crystal.jpg | Photo crystal
-- [ ] Hotel, Airbnb and hospitality: branded robes, towels and welcome gifts | Business | ig-towels.jpg | Corporate or team event
+- [x] Pet memorial and pet portrait crystals | Crystals | ig-dog-crystal.jpg | Photo crystal | published 2026-12-14 | pet-memorial-and-pet-portrait-crystals
+- [x] Hotel, Airbnb and hospitality: branded robes, towels and welcome gifts | Business | ig-towels.jpg | Corporate or team event | published 2026-12-14 | hotel-airbnb-and-hospitality-branded-robes-towels-and-welcome-gifts
 - [ ] Custom coasters and keychains: small gifts with big impact | Gift ideas | slate-coasters.jpg | Something else
 - [ ] How to prepare artwork and logos for printing or engraving | Business | tshirt-monogram.jpg | Custom apparel
