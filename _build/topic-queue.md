@@ -26,3 +26,5 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Hotel, Airbnb and hospitality: branded robes, towels and welcome gifts | Business | ig-towels.jpg | Corporate or team event | published 2026-12-14 | hotel-airbnb-and-hospitality-branded-robes-towels-and-welcome-gifts
 - [x] Custom coasters and keychains: small gifts with big impact | Gift ideas | slate-coasters.jpg | Something else | published 2026-12-17 | custom-coasters-and-keychains-small-gifts-with-big-impact
 - [x] How to prepare artwork and logos for printing or engraving | Business | tshirt-monogram.jpg | Custom apparel | published 2026-12-17 | how-to-prepare-artwork-and-logos-for-printing-or-engraving
+- [x] Engagement gifts: ideas for the newly engaged couple | Weddings | couple-portrait2.jpg | Wedding | published 2026-12-21 | engagement-gifts-for-the-newly-engaged-couple
+- [x] Engraved glassware for conferences, galas and company events | Business | wine-glass.jpg | Corporate or team event | published 2026-12-21 | engraved-glassware-for-conferences-galas-and-company-events
