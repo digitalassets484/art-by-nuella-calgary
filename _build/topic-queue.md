@@ -28,3 +28,5 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] How to prepare artwork and logos for printing or engraving | Business | tshirt-monogram.jpg | Custom apparel | published 2026-12-17 | how-to-prepare-artwork-and-logos-for-printing-or-engraving
 - [x] Engagement gifts: ideas for the newly engaged couple | Weddings | couple-portrait2.jpg | Wedding | published 2026-12-21 | engagement-gifts-for-the-newly-engaged-couple
 - [x] Engraved glassware for conferences, galas and company events | Business | wine-glass.jpg | Corporate or team event | published 2026-12-21 | engraved-glassware-for-conferences-galas-and-company-events
+- [x] Planning a milestone birthday: keepsakes for a 50th, 60th or 70th | Events | ig-70th-tumblers.jpg | Birthday party | published 2026-12-24 | planning-a-milestone-birthday-keepsakes-for-a-50th-60th-or-70th
+- [x] Volunteer and church appreciation awards: what to write and give | Business | church-award.jpg | Plaque or award | published 2026-12-24 | volunteer-and-church-appreciation-awards-what-to-write-and-give
