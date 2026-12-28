@@ -30,3 +30,5 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Engraved glassware for conferences, galas and company events | Business | wine-glass.jpg | Corporate or team event | published 2026-12-21 | engraved-glassware-for-conferences-galas-and-company-events
 - [x] Planning a milestone birthday: keepsakes for a 50th, 60th or 70th | Events | ig-70th-tumblers.jpg | Birthday party | published 2026-12-24 | planning-a-milestone-birthday-keepsakes-for-a-50th-60th-or-70th
 - [x] Volunteer and church appreciation awards: what to write and give | Business | church-award.jpg | Plaque or award | published 2026-12-24 | volunteer-and-church-appreciation-awards-what-to-write-and-give
+- [x] Valentine's Day gifts that feel personal, not predictable | Gift ideas | couple-rose.jpg | Photo crystal | published 2026-12-28 | valentines-day-gifts-that-feel-personal
+- [x] Custom merch for clubs, community groups and small brands: where to begin | Business | merch-set.jpg | Custom apparel | published 2026-12-28 | custom-merch-for-clubs-community-groups-and-small-brands
