@@ -32,3 +32,5 @@ Categories in use: Events, Weddings, Gift ideas, Crystals, Apparel, Business. CT
 - [x] Volunteer and church appreciation awards: what to write and give | Business | church-award.jpg | Plaque or award | published 2026-12-24 | volunteer-and-church-appreciation-awards-what-to-write-and-give
 - [x] Valentine's Day gifts that feel personal, not predictable | Gift ideas | couple-rose.jpg | Photo crystal | published 2026-12-28 | valentines-day-gifts-that-feel-personal
 - [x] Custom merch for clubs, community groups and small brands: where to begin | Business | merch-set.jpg | Custom apparel | published 2026-12-28 | custom-merch-for-clubs-community-groups-and-small-brands
+- [x] Housewarming gifts that make a new place feel like home | Gift ideas | board-detail.jpg | Chopping board | published 2026-12-31 | housewarming-gifts-that-make-a-new-place-feel-like-home
+- [x] Beyond photos: logos, emblems and artwork in 3D crystal | Crystals | crystal-led.jpg | Photo crystal | published 2026-12-31 | beyond-photos-logos-emblems-and-artwork-in-3d-crystal
